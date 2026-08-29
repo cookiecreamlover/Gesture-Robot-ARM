@@ -1,0 +1,10 @@
+{
+  "camera": 0,
+  "baud": 115200,
+  "calibration_seconds": 2.0,
+  "speed_xy": 0.15,
+  "speed_z": 0.15,
+  "speed_depth": 0.10,
+  "speed_roll": 0.40,
+  "deadzone": 0.18
+}
